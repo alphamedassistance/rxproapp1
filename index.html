@@ -1327,20 +1327,20 @@
                     const username = usernameInput.value.trim();
                     const password = passwordInput.value;
 
-                    if (username === 'account1' && password === 'store2025') {
+                    if (username === 'account2' && password === 'store2026') {
                         sessionStorage.setItem('loggedIn', 'true');
                         showInventoryPage();
                         await refreshAndRenderTable();
                         loginErrorEl.textContent = '';
                     }
-                    else if (username != 'account1' && password === 'store2025') {
+                    else if (username != 'account2' && password === 'store2026') {
                         sessionStorage.setItem('loggedIn', 'true');
                         
                         await refreshAndRenderTable();
                         loginErrorEl.textContent = 'invalid username';
                     }
 
-                    else if (username === 'account1' && password != 'store2025') {
+                    else if (username === 'account2' && password != 'store2026') {
                         sessionStorage.setItem('loggedIn', 'true');
                         
                         await refreshAndRenderTable();
@@ -2588,4 +2588,5 @@
         });
     </script>
 </body>
+
 </html>
